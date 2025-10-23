@@ -1,0 +1,212 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.homepage {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    width: 100%;
+    height: 25px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+#line1 {
+    padding-top: 250px;
+    color: #FBD784;
+    word-spacing: 5px;
+    padding-left: 160px;
+}
+
+#start {
+    padding-top: 240px;
+}
+
+#end {
+    padding-right: 15px;
+    padding-top: 160px;
+}
+
+#scroll {
+    padding-left: 160px;
+}
+
+#logo {
+    padding-left: 30px;
+}
+
+#account {
+    display: flex;
+    align-items: center;
+    padding-right: 30px;
+}
+
+#navcontent {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+#cart {
+    height: 15px;
+    width: 15px;
+    padding-right: 5px;
+}
+
+.homepage-contents {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 80px;
+}
+
+#center-content {
+    padding-top: 20px;
+    padding: 30px;
+    padding-left: 160px;
+}
+
+#line2 {
+    color: #FBD784;
+    word-spacing: 5px;
+}
+
+h1 {
+    color: white;
+}
+
+h4 {
+    color: #FBD784;
+}
+
+h6 {
+    color: white;
+}
+
+body {
+    background-color: #0B1D26;
+    background-image: url(images/mountain.png),url(images/land.png);
+    height: 100vh;
+    background-position: center,bottom;
+    background-size: cover,cover;
+    background-repeat: no-repeat,no-repeat;
+    background-position-y: 450px,942px;
+}
+
+.cards {
+    height: auto;
+    width: 70%;
+    display: flex;
+    justify-self: center;
+    margin-top: 900px;
+}
+
+#srno {
+    height: 150px;
+    margin-top: 125px;
+    margin-right: -170px;
+
+}
+#srno1{
+    height: 150px;
+    margin-bottom: -80px;
+}
+#srno2{
+    height: 150px;
+    margin-top: 130px;
+    margin-right: -220px;
+}
+
+#line2 {
+    padding-left: 100px;
+}
+
+#center-content1 {
+    padding-left: 100px;
+    padding-top: 15px;
+}
+
+#main-content {
+    align-content: center;
+    justify-content: space-around;
+    padding:10px;
+
+}
+
+#img1 {
+    height: 500px;
+    width: 300px;
+    padding: 50px;
+    padding-left: 25px;
+    object-fit:cover;
+    object-position:center;
+}
+
+#flex {
+    display: flex;
+    margin-top: 300px;    
+}
+
+#card1 {
+    display: flex;
+    flex-direction: row;
+
+    
+}
+.card2{    
+    display:flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+.card3{
+    display: flex;
+    flex-direction: row;
+    margin-top: -300;
+}
+#div1{
+    width:60%;
+    flex:1;
+}
+#div2{
+    align-content: center;
+    width:60%;
+    flex:1;
+}
+
+#ending {
+    display: flex;
+    margin-top: 70px;
+    padding-bottom: 50px;
+}
+
+#ending1 {
+    height: 150px;
+    width: 45%;
+    padding-left: 200px;
+    word-spacing: 3px;
+}
+
+#ending2 {
+    height: 150px;
+    width: 23%;
+    
+}
+
+#ending3 {
+    height: 150px;
+    width: 25%;
+    margin-right: 70px;
+
+}
+#arrow{
+    height:10px;
+    align-items: center;
+}
